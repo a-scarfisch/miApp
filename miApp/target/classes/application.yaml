@@ -1,0 +1,13 @@
+spring:
+  config:
+    import: optional:file:.env[.properties]
+
+  datasource:
+    url: 'jdbc:postgresql://ep-divine-fog-ac6au2gj-pooler.sa-east-1.aws.neon.tech/miApp?user=neondb_owner&password=npg_6tKFDL8dIseR&sslmode=require&channelBinding=require'
+    username: 'neondb_owner'
+    password: 'npg_6tKFDL8dIseR'
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
